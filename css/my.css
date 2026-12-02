@@ -1,0 +1,14 @@
+.card-subtitle {
+  margin-top: 1.5rem;
+}
+
+.people {
+  align-self: center;
+  height: 300px;
+  width: fit-content;
+}
+
+.card-bottom {
+    margin-top: auto; 
+}
+

@@ -1,0 +1,86 @@
+[
+  {
+    "id": "1",
+    "title": "Project Hail Mary",
+    "vendor_code": "100",
+    "description": "Астронавт с амнезией спасает угасающее Солнце вместе с инопланетянином.",
+    "img": "./images/1.jpg"
+  },
+  {
+    "id": "2",
+    "title": "Primetime",
+    "vendor_code": "200",
+    "description": "Журналист и активисты разоблачают преступников в скандальном телешоу.",
+    "img": "./images/2.jpg"
+  },
+  {
+    "id": "3",
+    "title": "Digger",
+    "vendor_code": "300",
+    "description": "Нефтяной магнат пытается спасти мир после устроенной им катастрофы.",
+    "img": "./images/3.jpg"
+  },
+  {
+    "id": "4",
+    "title": "Clayface",
+    "vendor_code": "400",
+    "description": "Изуродованный актёр становится меняющим форму монстром ради мести.",
+    "img": "./images/4.jpg"
+  },
+  {
+    "id": "5",
+    "title": "Spider-Man",
+    "vendor_code": "500",
+    "description": "Забытый всеми Питер Паркер защищает Эм-Джей от опасного телепата.",
+    "img": "./images/5.jpg"
+  },
+  {
+    "id": "6",
+    "title": "The Odyssey",
+    "vendor_code": "600",
+    "description": "Царь Одиссей возвращается домой после войны сквозь смертельные опасности.",
+    "img": "./images/6.jpg"
+  },
+  {
+    "id": "7",
+    "title": "Backrooms",
+    "vendor_code": "700",
+    "description": "Психотерапевт ищет пропавшего клиента в бесконечном лабиринте жёлтых комнат.",
+    "img": "./images/7.jpg"
+  },
+  {
+    "id": "8",
+    "title": "Supergirl",
+    "vendor_code": "800",
+    "description": "Супергёрл и юная воительница преследуют космического пирата по галактике.",
+    "img": "./images/8.jpg"
+  },
+  {
+    "id": "9",
+    "title": "You can see everything",
+    "vendor_code": "900",
+    "description": "Хроника последних дней Элизабет Холмс на свободе перед тюрьмой.",
+    "img": "./images/9.jpg"
+  },
+  {
+    "id": "10",
+    "title": "Rose",
+    "vendor_code": "1000",
+    "description": "Женщина под видом солдата строит жизнь в деревне XVII века.",
+    "img": "./images/10.jpg"
+  },
+  {
+    "id": "11",
+    "title": "Godzilla",
+    "vendor_code": "1100",
+    "description": "Послевоенная Япония сталкивается с новой угрозой Кинга Гидоры и Годзиллы.",
+    "img": "./images/11.jpg"
+  },
+  {
+    "id": "12",
+    "title": "Resident Evil",
+    "vendor_code": "1200",
+    "description": "Курьер пытается выжить в больнице во время зомби-эпидемии.",
+    "img": "./images/12.jpg"
+  }
+]
